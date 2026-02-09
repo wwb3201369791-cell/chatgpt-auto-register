@@ -1,0 +1,25 @@
+# 环境配置（包含敏感信息）
+.env
+
+# 输出文件
+registered_accounts.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
